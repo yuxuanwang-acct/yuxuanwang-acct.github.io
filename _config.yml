@@ -9,7 +9,7 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
-title                    : "Yuxuan (Elijah) Wang"
+title                    : "Yuxuan Wang"
 title_separator          : "-"
 name                     : &name "Yuxuan Wang"
 description              : &description "Yuxuan Wang's academic website"   # Update this with a general description of your site, this is the default if not overridden by a page
@@ -23,7 +23,7 @@ repository               : "yuxuanwang-acct/yuxuanwang-acct.github.io"
 author:
   # Biographic information
   avatar           : "profile.png"
-  name             : "Yuxuan (Elijah) Wang"
+  name             : "Yuxuan Wang"
   pronouns         : "he/him/his"  
   bio              : "Assistant Professor in Accounting"
   location         : "China"
