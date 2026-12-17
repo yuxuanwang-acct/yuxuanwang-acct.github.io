@@ -7,4 +7,4 @@ redirect_from:
   - /resume
 ---
 
-[Download my CV (PDF)]({{ '/files/cv.pdf' | relative_url }})
+[Download my CV (PDF)]({{ '/files/cv.pdf' | relative_url }}) (updated December 2026)
