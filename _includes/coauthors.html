@@ -1,0 +1,6 @@
+{%- comment -%}Match the name used on the papers, independently of the sidebar display name.{%- endcomment -%}
+{%- assign byline = include.authors | replace: ', and ', ', ' | replace: ' and ', ', ' | split: ', ' -%}
+{%- assign coauthors = byline | where_exp: "person", "person != site.name" -%}
+{%- if coauthors.size > 0 -%}
+Coauthored with {{ coauthors | array_to_sentence_string | escape }}
+{%- endif -%}
