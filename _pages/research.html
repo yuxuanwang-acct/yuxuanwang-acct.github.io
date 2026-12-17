@@ -1,0 +1,86 @@
+---
+layout: archive
+title: "Research"
+permalink: /research/
+author_profile: true
+working_papers:
+  - title: "Every Cloud Has a Silver Lining: Analysis of Liquidation Likelihood for Negative Book Value Firms"
+    authors: "Rong Huang, John Shon, Yuxuan Wang, and Sha Zhao"
+    status: "Revise & Resubmit"
+    journal: "Contemporary Accounting Research"
+    notes:
+      - "Best Paper Award, Journal of Accounting, Auditing & Finance Conference 2024"
+      - "Outstanding Paper Award, 22nd Symposium on Empirical Accounting Research in China"
+      - "Outstanding Paper Award, The British Accounting Review"
+  - title: "When Tax Authorities Know More: Tax Information Sharing and Corporate Loan Pricing"
+    authors: "Vincent (Yongzhao) Lin, Yuxuan Wang, Ryan Wilson, and Hongpan Zhang"
+  - title: "Strategic Orientation and CEO Risk-Taking Incentives"
+    authors: "Rong Huang, Wenhui Li, Xiaorong Li, and Yuxuan Wang"
+    notes:
+      - "Presented at the American Accounting Association 2024 Annual Meeting"
+      - "Presented at the 24th Symposium on Empirical Accounting Research in China"
+work_in_progress:
+  - title: "Information Content of Growth Opportunity Narratives"
+    authors: "Rong Huang, Yuxuan Wang, Xiao-Jun Zhang, and Sha Zhao"
+  - title: "Severance Plans and Firm Innovation"
+    authors: "Yuxuan Wang and Hongpan Zhang"
+---
+
+<style>
+  .research-list { max-width: 44em; overflow-wrap: anywhere; }
+  .research-list h2 { margin: 1.7em 0 0.9em; padding-bottom: 0.35em; border-bottom: 1px solid var(--global-border-color); }
+  .research-list article { margin-bottom: 1.65em; }
+  .research-list h3 { margin: 0 0 0.35em; font-size: 1.08em; line-height: 1.35; }
+  .research-list p { margin: 0.15em 0; }
+  .research-list .paper-excerpt { font-size: 1em; line-height: 1.55; margin-top: 0.65em; }
+  .research-list ul { padding-left: 1.25em; margin: 0.45em 0 0; font-size: 0.94em; }
+  .research-list li { margin-bottom: 0.25em; }
+  .research-list .doi { white-space: nowrap; margin-left: 0.25em; }
+</style>
+
+<div class="research-list">
+  {% if site.author.googlescholar %}
+    <p>You can also find my articles on <a href="{{ site.author.googlescholar | escape }}">Google Scholar</a>.</p>
+  {% endif %}
+
+  <section aria-labelledby="journal-articles">
+    <h2 id="journal-articles">Journal Articles</h2>
+    {% for paper in site.publications reversed %}
+      {% unless paper.category == 'manuscripts' %}{% continue %}{% endunless %}
+      <article>
+        <h3><a href="{{ paper.url | relative_url }}">{{ paper.title | escape }}</a></h3>
+        <p>{% include coauthors.html authors=paper.authors %}</p>
+        <p><em>{{ paper.venue | escape }}</em>, {{ paper.date | date: "%Y" }}{% if paper.issue %}, {{ paper.issue | escape }}{% endif %}.
+          {% if paper.doi %}<a class="doi" href="https://doi.org/{{ paper.doi | escape }}">DOI</a>{% endif %}
+        </p>
+        {% if paper.excerpt %}<div class="paper-excerpt">{{ paper.excerpt | markdownify }}</div>{% endif %}
+      </article>
+    {% endfor %}
+  </section>
+
+  <section aria-labelledby="working-papers">
+    <h2 id="working-papers">Working Papers</h2>
+    {% for paper in page.working_papers %}
+      <article>
+        <h3>{{ paper.title | escape }}</h3>
+        <p>{% include coauthors.html authors=paper.authors %}</p>
+        {% if paper.status %}<p>{{ paper.status | escape }}, <em>{{ paper.journal | escape }}</em></p>{% endif %}
+        {% if paper.notes %}
+          <ul>
+            {% for note in paper.notes %}<li>{{ note | escape }}</li>{% endfor %}
+          </ul>
+        {% endif %}
+      </article>
+    {% endfor %}
+  </section>
+
+  <section aria-labelledby="work-in-progress">
+    <h2 id="work-in-progress">Work in Progress</h2>
+    {% for paper in page.work_in_progress %}
+      <article>
+        <h3>{{ paper.title | escape }}</h3>
+        <p>{% include coauthors.html authors=paper.authors %}</p>
+      </article>
+    {% endfor %}
+  </section>
+</div>
