@@ -1,64 +1,55 @@
 ---
 layout: archive
-title: "CV"
+title: "Curriculum Vitae"
 permalink: /cv/
 author_profile: true
 redirect_from:
   - /resume
 ---
 
-{% include base_path %}
+[Download my CV (PDF)]({{ '/files/cv.pdf' | relative_url }}) · Updated December 2026
 
-Education
-======
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
-* M.S. in Jekyll, GitHub University, 2014
-* B.S. in GitHub, GitHub University, 2012
+## Academic Appointment
 
-Work experience
-======
-* Spring 2024: Academic Pages Collaborator
-  * GitHub University
-  * Duties includes: Updates and improvements to template
-  * Supervisor: The Users
+**Assistant Professor of Accounting** · 2025–present  
+School of Business, Sun Yat-sen University
 
-* Fall 2015: Research Assistant
-  * GitHub University
-  * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
+## Education
 
-* Summer 2015: Research Assistant
-  * GitHub University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git
-  
-Skills
-======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
+- **Fudan University** · 2020–2025  
+  Ph.D. in Management (Accounting), School of Management
+- **Washington University in St. Louis** · 2024–2025  
+  Visiting Doctoral Student, Olin Business School
+- **University of International Business and Economics** · 2016–2020  
+  Bachelor's degrees in Management (Accounting) and Economics (Finance, minor)
 
-Publications
-======
-  <ul>{% for post in site.publications reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Talks
-======
-  <ul>{% for post in site.talks reversed %}
-    {% include archive-single-talk-cv.html  %}
-  {% endfor %}</ul>
-  
-Teaching
-======
-  <ul>{% for post in site.teaching reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Service and leadership
-======
-* Currently signed in to 43 different slack teams
+## Publications
+
+{% for paper in site.publications reversed %}
+{% if paper.category == 'manuscripts' and paper.citation %}
+<p>{{ paper.citation }}</p>
+{% endif %}
+{% endfor %}
+
+## Teaching
+
+Undergraduate courses at Sun Yat-sen University
+
+{% for course in site.teaching reversed %}
+<p><strong>{{ course.term }}</strong> · <a href="{{ course.url | relative_url }}">{{ course.title }}</a> · Instructor</p>
+{% endfor %}
+
+## Conference Activities
+
+- **Discussant** · Journal of Accounting, Auditing & Finance International Symposium, Xiamen, 2026
+- **Presenter** · American Accounting Association Annual Meeting, Washington, D.C., 2024
+- **Presenter** · 22nd Symposium on Empirical Accounting Research in China, Beijing, 2023
+
+## Professional Service
+
+Ad hoc reviewer for the *Journal of Accounting, Auditing & Finance* and the 2026 Management Accounting Section Midyear Meeting.
+
+## Honors and Awards
+
+- Outstanding Reviewer Award, Management Accounting Section Midyear Meeting, American Accounting Association, 2026
+- National Scholarship for Doctoral Students, 2023 and 2024
