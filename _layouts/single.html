@@ -37,8 +37,7 @@ layout: default
         {% if page.collection == 'teaching' %}
           <p> {{ page.type }}, <i>{{ page.venue }}</i>, {{ page.date | default: "1900-01-01" | date: "%Y" }} </p>
         {% elsif page.collection == 'publications' and page.authors %}
-          {% capture author_name %}<strong>{{ site.author.name | escape }}</strong>{% endcapture %}
-          <p>{{ page.authors | escape | replace: site.author.name, author_name }}<br>
+          <p>{% include coauthors.html authors=page.authors %}<br>
             <em>{{ page.venue | escape }}</em>, {{ page.date | date: "%Y" }}{% if page.issue %}, {{ page.issue | escape }}{% endif %}.
             {% if page.doi %}<a href="https://doi.org/{{ page.doi | escape }}">DOI</a>{% endif %}
           </p>
