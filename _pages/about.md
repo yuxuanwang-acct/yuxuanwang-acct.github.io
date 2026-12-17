@@ -1,6 +1,6 @@
 ---
 permalink: /
-title: "Yuxuan Wang"
+title: "Yuxuan (Elijah) Wang"
 author_profile: true
 redirect_from: 
   - /about/
@@ -13,5 +13,5 @@ My research focuses on debt contracts, labor contracts, and how contractual arra
 
 ### Highlights & Links
 - **Curriculum Vitae:** Download my full [CV (PDF)](/files/cv.pdf) (updated December 2026).
-- **Research & Profiles:** View my [Publications](/publications/) or visit my [Google Scholar](https://scholar.google.com/citations?user=AGh-WlQAAAAJ&hl=en) and [ORCID](https://orcid.org/0009-0001-3991-8826).
+- **Research & Profiles:** View my [Research](/research/) or visit my [Google Scholar](https://scholar.google.com/citations?user=AGh-WlQAAAAJ&hl=en) and [ORCID](https://orcid.org/0009-0001-3991-8826).
 - **Contact:** Feel free to reach out via email at [wangyx653@mail.sysu.edu.cn](mailto:wangyx653@mail.sysu.edu.cn).
