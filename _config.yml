@@ -29,7 +29,7 @@ author:
   location         : "China"
   employer         : "Sun Yat-sen University"
   uri              : # URL
-  email            : "[elijahwyx127@gmail.com](mailto:elijahwyx127@gmail.com)"
+  email            : "elijahwyx127@gmail.com"
 
   # Academic websites
   #academia         : # URL
@@ -190,6 +190,10 @@ exclude:
   - Rakefile
   - README
   - tmp
+  - talkmap
+  - talkmap.ipynb
+  - talkmap_out.ipynb
+  - talkmap.py
   - vendor
 keep_files:
   - .git
